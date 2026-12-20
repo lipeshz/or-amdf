@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Orça MDF",
+    "slug": "or-amdf",
+    "scheme": "orcamdf",
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-secure-store"
+    ],
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic"
+  }
+}
